@@ -1,0 +1,10 @@
+{
+  "id": "canvas-wheel-zoom",
+  "name": "Canvas Wheel Zoom",
+  "version": "1.0.0",
+  "minAppVersion": "1.16.2",
+  "description": "Set the native Canvas mouse-wheel behavior to zoom.",
+  "author": "onnestly",
+  "authorUrl": "https://github.com/onnestly",
+  "isDesktopOnly": true
+}
